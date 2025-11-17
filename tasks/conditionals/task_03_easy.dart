@@ -24,6 +24,8 @@ void main() {
   // Напишите ваш код здесь
   String firstName = 'Max';
   String lastName = 'Daniels';
-  String fullName = '$firstName $lastName';
+  String fullName = firstName + ' ' + lastName;
   String greeting = 'Привет';
+  print(greeting + ', ' + fullName + '!');
+
 }
